@@ -2,85 +2,85 @@
 BetterUsed
 # **Team**
 Team member：
-黄煜晖:469490762@qq.com
-练钊诚:trainertv@163.com
-陈伟滨:m18306675455@163.com
-林可儿:
-林淑英:925337950@qq.com
-# Short description of the app
-BetterUsed APP can provide a e-commerce platform of realizing the trade of Second-hand goods among students.It not only can solve some problems like wasting of used goods,but also help some students earn some extra gains.
+黄煜晖:469490762@qq.com  
+练钊诚:trainertv@163.com  
+陈伟滨:m18306675455@163.com  
+林可儿:  
+林淑英:925337950@qq.com  
+# Short description of the app  
+BetterUsed APP can provide a e-commerce platform of realizing the trade of Second-hand goods among students.It not only can solve some problems like wasting of used goods,but also help some students earn some extra gains.  
 # Idea Proposal
 
-[Link](https://github.com/CHENWWWBB/PlantL/wiki/Idea-Proposal)
+[Link](https://github.com/CHENWWWBB/PlantL/wiki/Idea-Proposal)  
 # Product Backlog
 
-Link to the issues labelled by ‘Product Backlog’
+Link to the issues labelled by ‘Product Backlog’  
 # Architecture & Design
 
-Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
+Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present  
 # Content
 
-Link to the content (questionnaire, pictures, links etc…)
-This may be in GitHub issues and labelled as Content
-We need to have access to all the content in one click!
+Link to the content (questionnaire, pictures, links etc…)  
+This may be in GitHub issues and labelled as Content   
+We need to have access to all the content in one click!  
 # Sprint Planning
 
-Sprint 1
-Spring 2
-Sprint 3
-测试
+Sprint 1  
+Spring 2  
+Sprint 3  
+测试  
 # Scrums
 
-    Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted
-    Sprint backlog 1
-    Spring 2
-    Sprint 3
-    …
+    Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted  
+    Sprint backlog 1  
+    Spring 2  
+    Sprint 3  
+    …  
 
 # Demo & Retrospectives
 
-    Organized in inverse chronological order
-    Demo & Retrospectives 3
-    Demo & Retrospectives 2
-    Demo & Retrospectives 1
-    …
+    Organized in inverse chronological order  
+    Demo & Retrospectives 3   
+    Demo & Retrospectives 2  
+    Demo & Retrospectives 1  
+    …  
 
 # Code
 
-    Link to the code. Be sure that all team members contribute to the code.
+    Link to the code. Be sure that all team members contribute to the code.  
 
 # Testing
 
-    Link to bug reports organized by sprint
-    Sprint 1
-    Sprint 2
-    Sprint 2
-    …
-    Reports on testing
+    Link to bug reports organized by sprint  
+    Sprint 1  
+    Sprint 2  
+    Sprint 2  
+    …   
+    Reports on testing  
 
 # Process description
 
-    Reflection on the process used during the project (to be done at the end of the semester)
+    Reflection on the process used during the project (to be done at the end of the semester)  
 
 # Communications
 
-    Description of all the team communication (chats, face-to-face meetings, SMS, social networks…)
+    Description of all the team communication (chats, face-to-face meetings, SMS, social networks…)  
 
 # Calendar
 
-    Link
+    Link  
 
 # Tools
 
-    List of tools for the project organized by Project Management, Technical and Communications tools
-    List all the tools
+    List of tools for the project organized by Project Management, Technical and Communications tools  
+    List all the tools    
 
 # NB:
 
-    The organization of the wiki is important
-    The English is important
-    The form is important. It must be easy for the reader to go through all the material
-    Create pages if necessary to make the documentation easier to read
-    Please do not use long urls. Use short urls
-    The organization of the wiki can be changed but all the components must be available
-    The size of the images on the wiki must be adapted
+    The organization of the wiki is important  
+    The English is important  
+    The form is important. It must be easy for the reader to go through all the material   
+    Create pages if necessary to make the documentation easier to read  
+    Please do not use long urls. Use short urls  
+    The organization of the wiki can be changed but all the components must be available  
+    The size of the images on the wiki must be adapted  
