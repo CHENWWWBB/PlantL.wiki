@@ -2,14 +2,13 @@
 BetterUsed
 # **Team**
 Team member：
-黄煜晖
-练钊诚
-陈伟滨
-林可儿
-林淑英
-Short description of the app
-
-
+黄煜晖:469490762@qq.com
+练钊诚:trainertv@163.com
+陈伟滨:m18306675455@163.com
+林可儿:
+林淑英:925337950@qq.com
+# Short description of the app
+BetterUsed APP can provide a e-commerce platform of realizing the trade of Second-hand goods among students.It not only can solve some problems like wasting of used goods,but also help some students earn some extra gains.
 # Idea Proposal
 
 Link
