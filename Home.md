@@ -11,7 +11,7 @@ Team member：
 BetterUsed APP can provide a e-commerce platform of realizing the trade of Second-hand goods among students.It not only can solve some problems like wasting of used goods,but also help some students earn some extra gains.
 # Idea Proposal
 
-Link
+[Link](https://github.com/CHENWWWBB/PlantL/wiki/Idea-Proposal)
 # Product Backlog
 
 Link to the issues labelled by ‘Product Backlog’
