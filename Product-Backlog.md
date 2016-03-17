@@ -1,3 +1,6 @@
+#用例图
+[link](https://github.com/CHENWWWBB/PlantL/blob/master/QQ%E5%9B%BE%E7%89%8720160317230937.png)  
+
 |id|story|priority|
 |-----|:----:|:----:|
 |1     | I hope I can register an account and login to my account    |   1   |
