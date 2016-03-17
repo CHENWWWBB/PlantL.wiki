@@ -1,7 +1,7 @@
 # **App Name**
 BetterUsed
 # **Team**
-Team member：
+Team member：  
 黄煜晖:469490762@qq.com  
 练钊诚:trainertv@163.com  
 陈伟滨:m18306675455@163.com  
